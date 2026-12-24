@@ -1,0 +1,65 @@
+{
+ "version": "2026-12-24.0c542f4f",
+ "files": [
+  {
+   "path": "UEFN/ANIMATION_AND_EFFECTS.md",
+   "sha256": "e132b89f647dc91c779eb9eb77493deef5730d2382243806c54669cc63b49bdd"
+  },
+  {
+   "path": "UEFN/BUILD_AND_DEBUG.md",
+   "sha256": "9432092b0393f5c2ecea3cedbcd5ffecf13a06e6c27e4d7694995aa76880fbc8"
+  },
+  {
+   "path": "UEFN/DEVICES.md",
+   "sha256": "49567104eb02d7595d4fc83eb25f26109b1dcc732b6c84289e0c55ae0dfce92f"
+  },
+  {
+   "path": "UEFN/EDITOR_TOOLS.md",
+   "sha256": "b08f0f14e5ce5e6c2b003d5e3525eb4cdad260f68ea23058c37d5d20e08ebeca"
+  },
+  {
+   "path": "UEFN/INPUT_AND_MOBILE.md",
+   "sha256": "46dec63e055ab3e86bf87b5077be03d38bb0afa5202c487ed2a7fb457ea2f5a3"
+  },
+  {
+   "path": "UEFN/ITEMS_AND_ABILITIES.md",
+   "sha256": "06e937d8a98fc8128a56a1904a4e6a0c70030baaad8c3534a13f999606ce0423"
+  },
+  {
+   "path": "UEFN/NPC_AND_AI.md",
+   "sha256": "b871d14cec0a94666aaa14372a839e0bb5f14e0a11bbc7bad70f559f04e93c7a"
+  },
+  {
+   "path": "UEFN/PERFORMANCE_AND_MEMORY.md",
+   "sha256": "b9388590e1b98d5ffe6593249edcdbfa3b953daaf729ad2d9daa4c71d38ee822"
+  },
+  {
+   "path": "UEFN/PUBLISHING.md",
+   "sha256": "47ec4fd593a6d8870971243ede6b0fa94c8479010c0789e8693d76aa1a2793c8"
+  },
+  {
+   "path": "UEFN/SAVE_DATA.md",
+   "sha256": "36b932aef0e7d2e5dfbe1bbb183cd5f84d1944c2d57aa4c793dde3a5c0409322"
+  },
+  {
+   "path": "UEFN/SCENE_GRAPH.md",
+   "sha256": "3990c24dccf66c6a7cb2a19570cf87cca8cb764e38788465b03dd86da7406238"
+  },
+  {
+   "path": "UEFN/SELLING.md",
+   "sha256": "f5be143e6c9bfc7699cb03ba370e1aab6f9ac1e72b222640494654dcc6aee008"
+  },
+  {
+   "path": "UEFN/UI.md",
+   "sha256": "15af310d95e6fde01e87d60de0e3563c330a20315ef981e3ceffdf82c9cd2f66"
+  },
+  {
+   "path": "UEFN/VERSE_LANGUAGE.md",
+   "sha256": "08b3df7081c2c64aa1c166551c07356e99f3f0453cd345dd9276f34e73c37742"
+  },
+  {
+   "path": "UEFN/VERSION_HISTORY.md",
+   "sha256": "27e2203bcdb4811b57de34fb5c43046b78b3edafc6c659ffeae84e3fa307bcd0"
+  }
+ ]
+}
