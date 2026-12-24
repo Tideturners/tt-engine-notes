@@ -308,3 +308,12 @@ Fortnite 44.10. Approved 2026-12-24. Written from Epic's sources only.
 **Source:** https://dev.epicgames.com/documentation/en-us/fortnite/44-10-fortnite-ecosystem-updates-and-release-notes (44.10)
 **API 44.10:** not an API name
 **Label:** official, not tested by us
+
+### [TOOL-048] The first Python message to a closed Unreal Assistant panel is lost
+[proven by us] · 2026-12-24 · UEFN 44.10
+**Symptom:** A Python script calls `unreal.AIAssistantInstance.get().send_text_message(...)` while the Unreal Assistant panel is closed. The panel opens, but the message never arrives and the panel stays on an empty New Chat.
+**Cause:** The first call opens the panel; the message sent with it is not delivered. Why is not known.
+**Fix:** Call `get_conversation_json('')` first and repeat it every few seconds until its result says `is_complete`. Then call `send_text_message(...)`.
+**Tried and failed:** Sending the message a second time while the panel is still opening.
+**See also:** [TOOL-005], [TOOL-016]
+**API 44.10:** editor Python names, not in `API/`, which lists Verse names only

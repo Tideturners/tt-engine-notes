@@ -1,5 +1,5 @@
 {
- "version": "2026-12-24.0c542f4f",
+ "version": "2026-12-24.f8909da0",
  "files": [
   {
    "path": "UEFN/ANIMATION_AND_EFFECTS.md",
@@ -15,7 +15,7 @@
   },
   {
    "path": "UEFN/EDITOR_TOOLS.md",
-   "sha256": "b08f0f14e5ce5e6c2b003d5e3525eb4cdad260f68ea23058c37d5d20e08ebeca"
+   "sha256": "8ff754e0884adb660ae7366ef6432fb330df284e6a7f3c3e4399ea6bfb2446ca"
   },
   {
    "path": "UEFN/INPUT_AND_MOBILE.md",
