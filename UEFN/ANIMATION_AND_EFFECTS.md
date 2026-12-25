@@ -1,5 +1,5 @@
 # Animation, Sequencer, effects and materials
-Fortnite 44.10. Approved 2026-12-24. Written from Epic's sources only.
+Fortnite 44.10. Checked by Claude and Gemini 2026-12-25. Written from Epic's sources only.
 
 ## Start here
 
@@ -385,9 +385,9 @@ PlayIntro(Intro:cinematic_sequence_device)<suspends>:void =
 ## Timelines and Scene Graph animation
 
 ### [ANIM-056] The Timeline API is experimental
-**Fact:** `/Verse.org/Timeline` (44.10) runs your own code at points and over spans of time. Subclass `timeline_element_point` or `timeline_element_span`, add them with `AddElement[]`, and move time forward with `Update`.
+**Fact:** `/Verse.org/Timeline` (44.10) runs your own code at points and over spans of time. Subclass `timeline_element_point` or `timeline_element_span`, add them with `AddElement[]`, and move time forward or back with `Update`; the timeline has no loop of its own, and `End` on the timeline ends the spans that are still active. A point overrides `Update`, and its editable `CanUpdateForwards` and `CanUpdateBackwards` say in which direction it reacts. A span overrides `Begin`, `Update` and `End`. A callback can interrupt an update early. Your own subclasses can be edited in the Details panel; there is no visual timeline editor yet.
 **Source:** https://dev.epicgames.com/documentation/en-us/fortnite/44-10-fortnite-ecosystem-updates-and-release-notes (44.10), Epic's Fortnite API files (44.10)
-**API 44.10:** `timeline_element_point`, `timeline_element_span`, `AddElement`, `Update` found in `/Verse.org/Timeline`
+**API 44.10:** `timeline_element_point`, `timeline_element_span`, `AddElement`, `Update`, `CanUpdateForwards`, `CanUpdateBackwards` found in `/Verse.org/Timeline`
 **Label:** official, not tested by us
 
 ### [ANIM-057] Skeletal animation on entities is experimental and will be replaced

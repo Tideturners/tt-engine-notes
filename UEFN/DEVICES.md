@@ -1,5 +1,5 @@
 # Devices from Verse
-Fortnite 44.10. Approved 2026-12-24. Written from Epic's sources only.
+Fortnite 44.10. Checked by Claude and Gemini 2026-12-25. Written from Epic's sources only.
 
 ## Start here
 
